@@ -1,3 +1,5 @@
+![Chuan81 — pixel art workspace under a starry sky](assets/banner.png)
+
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=800&size=16&letterSpacing=bold&duration=2000&pause=1000&width=435&lines=>+Hello,+I'm+Chuan81.;>+I+write+Go.;>+I+contribute+to+open+source.)](https://git.io/typing-svg)
 # Hey, I'm Chuan81 👋
 
@@ -24,6 +26,21 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 [![My Skills](https://skillicons.dev/icons?i=go,c,cpp,arch,git&theme=dark)](https://skillicons.dev)
 
 ## 🌍 Open Source Contributions
+
+<!-- activity:start -->
+![Recent public contributions](assets/activity.svg)
+
+<details>
+<summary>Open contribution links</summary>
+
+**Merged** · [fiber#5201](https://github.com/gofiber/fiber/pull/5201) · [mygo#4782](https://github.com/egoist/mygo/pull/4782) · [mygo#4783](https://github.com/egoist/mygo/pull/4783)
+
+**Open PRs** · [aicsiy#9](https://github.com/KHWLGH/aicsiy/pull/9) · [endstone#646](https://github.com/EndstoneMC/endstone/pull/646) · [endstone#644](https://github.com/EndstoneMC/endstone/pull/644)
+
+**Issues** · [aicsiy#8](https://github.com/KHWLGH/aicsiy/issues/8) · [aicsiy#7](https://github.com/KHWLGH/aicsiy/issues/7) · [aicsiy#6](https://github.com/KHWLGH/aicsiy/issues/6)
+
+</details>
+<!-- activity:end -->
 
 | Project | Contributions |
 |---|---|
