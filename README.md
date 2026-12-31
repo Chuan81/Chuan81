@@ -17,9 +17,8 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 
 | Category | Technologies |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=go,c,cpp,kotlin,ts&theme=dark" height="36" alt="Go, C, C++, Kotlin, TypeScript" title="Go, C, C++, Kotlin, TypeScript"> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=go,c,cpp,kotlin&theme=dark" height="36" alt="Go, C, C++, Kotlin" title="Go, C, C++, Kotlin"> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=mysql,redis,rabbitmq&theme=dark" height="36" alt="MySQL, Redis, RabbitMQ" title="MySQL, Redis, RabbitMQ"><br>Gin · GORM · REST API |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=vue,react&theme=dark" height="36" alt="Vue, React" title="Vue, React"> |
 | **Environment** | <img src="https://skillicons.dev/icons?i=arch,git&theme=dark" height="36" alt="Arch Linux, Git" title="Arch Linux, Git"> |
 
 ## 🌍 Open Source Contributions
@@ -55,7 +54,8 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 
 | Project | Description |
 |---|---|
-| [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A high-concurrency flash sale backend built with Go. |
+| [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A Go backend for flash sales with Redis purchase checks and asynchronous order processing via RabbitMQ. |
+| [AnkiCraft](https://github.com/Chuan81/AnkiCraft) | A Kotlin mod for Minecraft that lets you review flashcards with a keypress or when you wake up in-game. Use local decks or connect to Anki. |
 
 ## 📫 Contact
 
