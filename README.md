@@ -12,18 +12,15 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 - 🐛 Interested in finding edge cases and fixing bugs in open source projects.
 - 🐧 Arch Linux user.
 - 🎮 Exploring Minecraft development and language learning tools.
-- 📫 Reach me at chuan8199@outlook.com.
 
 ## 🛠️ Tech Stack
 
 | Category | Technologies |
 |---|---|
-| Languages | Go · C · C++ · Kotlin · TypeScript |
-| Backend | Gin · GORM · REST API |
-| Frontend | Vue · React |
-| Environment | Arch Linux · Git |
-
-[![My Skills](https://skillicons.dev/icons?i=go,c,cpp,arch,git&theme=dark)](https://skillicons.dev)
+| **Languages** | <img src="https://skillicons.dev/icons?i=go,c,cpp,kotlin,ts&theme=dark" height="36" alt="Go, C, C++, Kotlin, TypeScript" title="Go, C, C++, Kotlin, TypeScript"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=mysql,redis,rabbitmq&theme=dark" height="36" alt="MySQL, Redis, RabbitMQ" title="MySQL, Redis, RabbitMQ"><br>Gin · GORM · REST API |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=vue,react&theme=dark" height="36" alt="Vue, React" title="Vue, React"> |
+| **Environment** | <img src="https://skillicons.dev/icons?i=arch,git&theme=dark" height="36" alt="Arch Linux, Git" title="Arch Linux, Git"> |
 
 ## 🌍 Open Source Contributions
 
@@ -42,6 +39,8 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 </details>
 <!-- activity:end -->
 
+### Notable Contributions
+
 | Project | Contributions |
 |---|---|
 | [egoist/mygo](https://github.com/egoist/mygo) | Git patch parsing, editor fixes and keyboard shortcuts |
@@ -57,3 +56,7 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 | Project | Description |
 |---|---|
 | [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A high-concurrency flash sale backend built with Go. |
+
+## 📫 Contact
+
+[chuan8199@outlook.com](mailto:chuan8199@outlook.com)
