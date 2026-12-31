@@ -57,6 +57,3 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 | Project | Description |
 |---|---|
 | [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A high-concurrency flash sale backend built with Go. |
-| [RoomSync](https://github.com/Chuan81/RoomSync) | A meeting room reservation system built with Gin and Vue 3. |
-| [Langwich](https://github.com/Chuan81/Langwich) | An AI-powered English learning assistant. |
-| [Chuan81_Wordbook](https://github.com/Chuan81/Chuan81_Wordbook) | A Kotlin Minecraft mod that makes language learning fun. |
