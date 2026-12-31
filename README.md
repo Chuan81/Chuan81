@@ -1,28 +1,31 @@
-![Pixel art of my workspace under a starry sky](assets/banner.png)
+![Chuan81 — pixel art workspace under a starry sky](assets/banner.png)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=800&size=16&letterSpacing=bold&duration=2000&pause=1000&width=435&lines=>+Hello,+I'm+Chuan81.;>+I+write+Go.;>+I+contribute+to+open+source.)](https://git.io/typing-svg)
 # Hey, I'm Chuan81 👋
 
-I build **Go backends** and contribute to open source. I also make tools for learning languages, including a Minecraft mod that lets me review flashcards when I wake up in the game.
+Go Developer · Open Source Contributor · Arch Linux Enthusiast
 
-I study at Guangzhou College of Commerce and use Arch Linux.
+## 🧑‍💻 About Me
 
-[Email me](mailto:chuan8199@outlook.com) · [Repositories](https://github.com/Chuan81?tab=repositories) · [Pull requests](https://github.com/search?q=author%3AChuan81+is%3Apr&type=pullrequests)
+- 🎓 Studying at Guangzhou College of Commerce.
+- 🔭 Building backend services and developer tools with Go.
+- 🐛 Interested in finding edge cases and fixing bugs in open source projects.
+- 🐧 Arch Linux user.
+- 🎮 Exploring Minecraft development and language learning tools.
+- 📫 Reach me at chuan8199@outlook.com.
 
-## Selected projects
+## 🛠️ Tech Stack
 
-| Project | What it does |
-| :--- | :--- |
-| [**Secgo-Mall**](https://github.com/Chuan81/Secgo-Mall) | A Go backend for flash sales. Redis checks purchase eligibility, RabbitMQ queues orders, and MySQL tracks inventory. |
-| [**AnkiCraft**](https://github.com/Chuan81/AnkiCraft) | Review flashcards in Minecraft with a keypress or an in-game event. Use the built-in deck offline or connect to Anki. |
-| [**RoomSync**](https://github.com/Chuan81/RoomSync) | Book meeting rooms, catch scheduling conflicts, and check in through a Vue 3 interface backed by Gin. |
-| [**JLPT-Ku**](https://github.com/Chuan81/jlpt-ku) | A Claude Code skill that breaks down Japanese sentences into readings, verb forms, and grammar patterns for JLPT study. |
+| Category | Technologies |
+|---|---|
+| Languages | Go · C · C++ · Kotlin · TypeScript |
+| Backend | Gin · GORM · REST API |
+| Frontend | Vue · React |
+| Environment | Arch Linux · Git |
 
-## Open source
+[![My Skills](https://skillicons.dev/icons?i=go,c,cpp,arch,git&theme=dark)](https://skillicons.dev)
 
-I like tracking down edge cases. Here are two I've fixed.
-
-- [**Fiber #5200**](https://github.com/gofiber/fiber/pull/5200) — Multipart uploads now use the current file path to determine the filename on every send.
-- [**mygo #4782**](https://github.com/egoist/mygo/pull/4782) — Fixed the TypeScript generator so fields promoted through embedded Go pointers keep `null` in their types.
+## 🌍 Open Source Contributions
 
 <!-- activity:start -->
 ![Recent public contributions](assets/activity.svg)
@@ -38,3 +41,22 @@ I like tracking down edge cases. Here are two I've fixed.
 
 </details>
 <!-- activity:end -->
+
+| Project | Contributions |
+|---|---|
+| [egoist/mygo](https://github.com/egoist/mygo) | Git patch parsing, editor fixes and keyboard shortcuts |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | Query parsing, HTTP headers and multipart binding PRs |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | Multipart upload and request handling PRs |
+| [df-mc/dragonfly](https://github.com/df-mc/dragonfly) | Entity persistence PR |
+| [EndstoneMC/endstone](https://github.com/EndstoneMC/endstone) | Python plugin API and event system PRs |
+
+[View all my pull requests →](https://github.com/pulls?q=is%3Apr+author%3AChuan81)
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A high-concurrency flash sale backend built with Go. |
+| [RoomSync](https://github.com/Chuan81/RoomSync) | A meeting room reservation system built with Gin and Vue 3. |
+| [Langwich](https://github.com/Chuan81/Langwich) | An AI-powered English learning assistant. |
+| [Chuan81_Wordbook](https://github.com/Chuan81/Chuan81_Wordbook) | A Kotlin Minecraft mod that makes language learning fun. |
