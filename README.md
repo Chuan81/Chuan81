@@ -56,6 +56,8 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 |---|---|
 | [Secgo-Mall](https://github.com/Chuan81/Secgo-Mall) | A Go backend for flash sales with Redis purchase checks and asynchronous order processing via RabbitMQ. |
 | [AnkiCraft](https://github.com/Chuan81/AnkiCraft) | A Kotlin mod for Minecraft that lets you review flashcards with a keypress or when you wake up in-game. Use local decks or connect to Anki. |
+| [MeetingNow](https://github.com/Chuan81/MeetingNow) | Find available meeting rooms by capacity and equipment, book recurring time slots, and check in by scanning a QR code. |
+| [ClickBlog](https://github.com/Chuan81/ClickBlog) | A Go blogging platform for writing and publishing Markdown posts, moderating comments, and tracking readership. |
 
 ## 📫 Contact
 
