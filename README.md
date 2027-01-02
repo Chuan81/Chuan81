@@ -29,7 +29,7 @@ Go Developer · Open Source Contributor · Arch Linux Enthusiast
 <details>
 <summary>Open contribution links</summary>
 
-**Merged** · [fiber#5200](https://github.com/gofiber/fiber/pull/5200) · [fiber#5201](https://github.com/gofiber/fiber/pull/5201) · [mygo#4782](https://github.com/egoist/mygo/pull/4782)
+**Merged** · [gin#5038](https://github.com/gin-gonic/gin/pull/5038) · [gin#5061](https://github.com/gin-gonic/gin/pull/5061) · [fiber#5200](https://github.com/gofiber/fiber/pull/5200)
 
 **Open PRs** · [dragonfly#1546](https://github.com/df-mc/dragonfly/pull/1546) · [dragonfly#1547](https://github.com/df-mc/dragonfly/pull/1547) · [endstone#646](https://github.com/EndstoneMC/endstone/pull/646)
 
